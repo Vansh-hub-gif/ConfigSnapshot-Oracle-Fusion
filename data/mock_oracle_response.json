@@ -1,0 +1,67 @@
+{
+    "subinventories": [
+      {
+        "organizationCode": "IND01",
+        "organizationName": "Main Warehouse",
+        "subinventoryCode": "FG",
+        "description": "Finished Goods",
+        "locatorControlType": "Prespecified",
+        "assetType": "Asset",
+        "reservable": true,
+        "nettable": true,
+        "includeInATP": true,
+        "defaultMaterialStatus": "Active",
+        "trackableAsLPN": false,
+        "disableDate": null
+      },
+      {
+        "organizationCode": "IND01",
+        "organizationName": "Main Warehouse",
+        "subinventoryCode": "RAW",
+        "description": "Raw Material",
+        "locatorControlType": "Dynamic",
+        "assetType": "Asset",
+        "reservable": true,
+        "nettable": true,
+        "includeInATP": false,
+        "defaultMaterialStatus": "Active",
+        "trackableAsLPN": false,
+        "disableDate": null
+      }
+    ],
+    
+    "locators": [
+      {
+        "organizationCode": "IND01",
+        "subinventoryCode": "FG",
+        "locatorValue": "A-01-01",
+        "locatorSegments": {
+          "aisle": "A",
+          "row": "01",
+          "bin": "01"
+        },
+        "description": "Finished Goods Rack",
+        "locatorType": "Storage",
+        "materialStatus": "Active",
+        "pickingSequence": 1,
+        "enabled": true,
+        "disableDate": null
+      },
+      {
+        "organizationCode": "IND01",
+        "subinventoryCode": "RAW",
+        "locatorValue": "B-02-05",
+        "locatorSegments": {
+          "aisle": "B",
+          "row": "02",
+          "bin": "05"
+        },
+        "description": "Raw Material Rack",
+        "locatorType": "Storage",
+        "materialStatus": "Active",
+        "pickingSequence": 2,
+        "enabled": true,
+        "disableDate": null
+      }
+    ]
+  }
